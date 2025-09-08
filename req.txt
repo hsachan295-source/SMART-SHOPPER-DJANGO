@@ -1,0 +1,7 @@
+django
+httpx[http2]
+pydantic[dotenv]
+beautifulsoup4
+lxml
+django-redis
+python-dotenv
